@@ -7,8 +7,8 @@ terraform {
   }
 }
 
-resource "b1ddi_ip_space" "tf_example_space" {
-  name = "tf_example_space"
+resource "b1ddi_ip_space" "text.com" {
+  name = "text.id"
   tags = {
     location   = "site1"
   }
@@ -17,6 +17,6 @@ resource "b1ddi_ip_space" "tf_example_space" {
 resource "b1ddi_address_block" "tf_example_address_block" {
   address = "192.168.1.0"
   cidr = 24
-  name = "tf_example_address_block"
+  name = "text.id"
   space = b1ddi_ip_space.tf_example_space.id
 }
